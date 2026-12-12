@@ -311,7 +311,8 @@ int main()
   
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
-# Ex.No:10 22/10/2026
+# Ex.No:10 
+# date:22/10/2026
   Generate the C code to display the pattern below.  
   
  0
